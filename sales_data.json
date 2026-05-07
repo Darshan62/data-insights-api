@@ -1,0 +1,26 @@
+[
+    {
+        "id": 1,
+        "product": "Laptop",
+        "category": "Electronics",
+        "sales": 50000
+    },
+    {
+        "id": 2,
+        "product": "Phone",
+        "category": "Electronics",
+        "sales": 30000
+    },
+    {
+        "id": 3,
+        "product": "Chair",
+        "category": "Furniture",
+        "sales": 10000
+    },
+    {
+        "id": 4,
+        "product": "Table",
+        "category": "Furniture",
+        "sales": 20000
+    }
+]
